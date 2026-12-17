@@ -1,8 +1,7 @@
 # The Wallpaper Collection
 
 <p align="center">
-  <strong>Eight years of desktop taste — one repo. ~6.1 GiB of media. 2,789 images + 18 videos. 29 flat shelves, zero subfolders.</strong><br>
-  <sub>八年策展 · 一个仓库 · 每层只有一级文件夹 · 拿来即用 · 不必再乱搜壁纸</sub>
+  <strong>Eight years of desktop taste — one repo. ~6.1 GiB of media. 2,789 images + 18 videos. 29 flat shelves, zero subfolders.</strong>
 </p>
 
 <p align="center">
@@ -20,37 +19,28 @@
 </p>
 
 <p align="center">
-  <a href="#english">English</a> · <a href="#中文">中文</a> · <a href="#get-it-in-30-seconds">Quick start</a> · <a href="#flat-by-design">Flat layout</a> · <a href="#starter-packs">Starter packs</a> · <a href="#star--fork--why-it-matters">Why Star / Fork</a> · <a href="MIGRATION.md">Migration</a>
+  <a href="#get-it-in-30-seconds">Quick start</a> · <a href="#flat-by-design">Flat layout</a> · <a href="#starter-packs">Starter packs</a> · <a href="#star--fork--why-it-matters">Why Star / Fork</a> · <a href="MIGRATION.md">Migration</a>
 </p>
 
 > [!IMPORTANT]
 > **2026-11-20 · New shelf: `GTAVI_Artwork_Wallpapers` — 146 images, flattened on arrival.**
 > The **Grand Theft Auto VI** artwork drop (Rockstar's official key art, postcards, album art, posters) arrived as **29 nested folders**. They were flattened into the shelf's top level, so it is now a **29th one-level shelf** — **19 sets in all six format cuts** (`landscape` 3840×2160, `portrait` 2160×3840, `phone` 2160×4800, `tablet` 3840×3840, `square` 2160×2160, `ultrawide` 5120×2160), `Jason_and_Lucia_02` with a second phone cut, **6 `*_With_Logos` variants** in three cuts each, the album cover, and 4 print-size posters up to 5775×7900.
 >
-> **2026-11-20 · 新增 `GTAVI_Artwork_Wallpapers`，146 张，进库即扁平化。** 《GTA VI》官方美术（角色主视觉、明信片、专辑封面、海报）原本是 29 个题材子文件夹，已全部拍平，成为**第 29 个一级文件夹**：**19 组角色/场景备齐 6 种版式**（`landscape` 3840×2160、`portrait` 2160×3840、`phone` 2160×4800、`tablet` 3840×3840、`square` 2160×2160、`ultrawide` 5120×2160），`Jason_and_Lucia_02` 另多一张 phone 版，另有 **6 组 `*_With_Logos` 带标版**（各 3 种版式）、专辑封面与 4 张印刷尺寸海报（最大 5775×7900）。角色和版式写在文件名里，不再靠目录区分。
->
 > **2026-10-28 · Every shelf is now exactly one level deep — `Folder/image.jpg`, no subfolders inside any of them.**
 > **804 files** moved up out of **68 nested folders**; **78 subfolders** are gone, **7 byte-identical duplicates** collapsed, **0 unique images lost**. **Why:** the macOS wallpaper pane only reads the folder you point at — it does not walk into subfolders, so a folder-of-folders shows an empty shelf. Now *System Settings → Wallpaper → Add Folder…* → pick any of the **29 shelves** and every image inside appears.
->
-> **2026-10-28 · 目录已扁平化：`文件夹/图片`，29 个收藏文件夹里不再有任何子文件夹。** **804 个文件**从 **68 个嵌套目录**上移、**78 个子文件夹**全部消失、**7 张逐字节重复图**合并，**没有丢失任何独有图片**。**原因：** macOS 壁纸面板只读取你选中的那一层文件夹，不会递归进子文件夹——所以「文件夹套文件夹」在壁纸面板里等于空目录。现在把任意一个**顶层文件夹**添加到壁纸面板，里面的图片会全部出现。
 
 > [!NOTE]
 > **2026-10-21 · History was rewritten.** Every old commit and tag now has a new SHA and ~480 files moved (`*.png` → `*.webp`; new `Phone Wallpapers/`, `Social Assets/`, `Ultrawide Wallpapers/` lanes). A clone or fork from before that date must be re-cloned — see **[MIGRATION.md](MIGRATION.md)**.
->
-> **2026-10-21 · 历史已重写。** 旧 commit 与 tag 全部换了 SHA，约 480 个文件迁移。此前 clone 或 fork 的请重新 clone，或按 **[MIGRATION.md](MIGRATION.md)** 处理。
 
 ---
 
 > **Enjoying this archive?** A **Star** helps others discover it on GitHub. A **Fork** saves the entire museum to your account — your backup, your remix, your PRs welcome.  
-> **喜欢这份收藏？** 点 **Star** 让更多人看见；**Fork** 一份到你自己账号，永久备份，也欢迎贡献壁纸。
 
 ---
 
-## English
-
 <a id="english"></a>
 
-### Your screen deserves better than a search result
+## Your screen deserves better than a search result
 
 Most wallpaper repos are a dump of random downloads — mislabeled files, duplicate resolutions, no story. **The Wallpaper Collection** is the opposite: a **personal museum** built since **2018**, organized into **29 top-level shelves** whose only job is to be *selectable*: one folder, one vibe, every image directly inside it.
 
@@ -719,347 +709,9 @@ Photographers, designers, and fellow curators — welcome.
 
 **Discoverability tags:** `wallpaper` `wallpapers` `4k-wallpaper` `ultrawide` `macos` `unsplash` `cyberpunk` `anime-wallpaper` `nasa` `curated` `desktop-background`
 
----
-
----
-
-## 中文
-
-<a id="中文"></a>
-
-<p align="center">
-  <a href="https://github.com/MilesCorporate/The-Wallpaper-Collection/stargazers"><img src="https://img.shields.io/badge/⭐_Star_收藏-ff4785?style=for-the-badge&logo=github" alt="Star"></a>
-  <a href="https://github.com/MilesCorporate/The-Wallpaper-Collection/fork"><img src="https://img.shields.io/badge/🍴_Fork_到自己账号-24292f?style=for-the-badge&logo=github" alt="Fork"></a>
-</p>
-
-### 你的桌面，值得比「搜索结果第一张」更好
-
-大多数壁纸仓库只是随机下载的堆叠——文件名混乱、分辨率重复、没有脉络。**The Wallpaper Collection** 恰恰相反：自 **2018** 年起持续维护的**个人壁纸博物馆**，按**年份**与**主题**编排成 **29 个顶层文件夹**，每个文件夹只做一件事——被你直接选中：**一级目录，图片全部平铺在里面**。
-
-克隆一次。按心情、设备或年代浏览。不必每周再在 Unsplash 里翻同一批标签。
-
-**若这份仓库帮你省下了搜索时间 — 请 [点个 Star](https://github.com/MilesCorporate/The-Wallpaper-Collection/stargazers)，让更多人发现它。**
-
----
-
-### 30 秒上手
-
-| 操作 | 说明 |
-|------|------|
-| **收藏** | [**Star**](https://github.com/MilesCorporate/The-Wallpaper-Collection/stargazers) — 关注更新，提高仓库曝光 |
-| **拥有副本** | [**Fork**](https://github.com/MilesCorporate/The-Wallpaper-Collection/fork) — 完整备份到你自己的 GitHub |
-| **本地使用** | 克隆（媒体文件约 6.1 GiB，历史已含在克隆体积内） |
-| **macOS 使用** | 系统设置 → 墙纸 → 添加文件夹… → 任选一个顶层文件夹 |
-
-```bash
-git clone https://github.com/MilesCorporate/The-Wallpaper-Collection.git
-# 或浅克隆：git clone --depth 1 https://github.com/MilesCorporate/The-Wallpaper-Collection.git
-```
-
-仓库地址：[github.com/MilesCorporate/The-Wallpaper-Collection](https://github.com/MilesCorporate/The-Wallpaper-Collection)
-
----
-
-### 扁平目录 — 为什么只有一层
-
-macOS 的墙纸面板只读取**你选中的那一层文件夹**，不会递归进子文件夹。选中一个「里面只有文件夹」的目录，等于选中一个空相册。所以本仓库的规则很简单：
-
-```
-The-Wallpaper-Collection/
-├── 2018-2020 Wallpaper/   ← 603 张，直接平铺
-├── 2021 Wallpaper/        ← 318 张图片 + 18 个视频
-├── 2022 Wallpaper/        ← 151 张
-├── GTAVI_Artwork_Wallpapers/  ← 146 张
-├── …                      ← 其余同理
-├── Ultrawide Wallpapers/  ← 186 张
-├── Phone Wallpapers/      ← 173 张
-└── README.md
-```
-
-**规则：`文件夹/` 里只有图片，永远不再套文件夹。**
-
-- **29 个顶层文件夹，一级到底，没有例外。**
-- **每个文件夹都是一个可直接使用的壁纸相册**——22 张或 603 张都行，macOS 认的就是这个单元。
-- **命令行也变简单了：** 不需要 `**` 通配和 `-maxdepth`，`ls "Ultrawide Wallpapers"` 就是全部。
-
-**在 macOS 上 20 秒接入：**
-
-1. **系统设置 → 墙纸 → 添加文件夹…**
-2. 选一个文件夹，例如 `~/Pictures/The-Wallpaper-Collection/2026 Wallpaper`
-3. 完成——该文件夹里的每张图都会进入轮换，不会因为藏在子目录里被跳过。
-
-想一次性把整个博物馆加进来？添加仓库根目录即可，macOS 会把 29 个顶层文件夹分别作为相册列出，每一个都已经是扁平的。
-
-*Windows 的「幻灯片放映 → 浏览」、GNOME / KDE 的幻灯片插件、Wallpaper Engine 的文件夹监控，同样都只读一层——所以这样的结构在哪都好用。*
-
-<details>
-<summary><strong>2026-10-28 扁平化改了什么</strong></summary>
-
-| 变更 | 明细 |
-|---|---|
-| **文件上移** | **804 个**文件从 **68 个嵌套目录**移入所属顶层文件夹（`Phone Wallpapers/iOS/…`、`2021/CyberPunk 2077/Arasaka/`、`Windows11/Wallpaper/ThemeA/`、`Social Assets/The Crew 2/01_SCREENSHOTS/` 等） |
-| **删除目录** | **78 个** —— 上面 68 个，加上 10 个只装文件夹的中间层；包括深达两级的 `Windows11-DefaultWallpaper/4K/Wallpaper/Windows/` |
-| **合并重复** | **7 张**逐字节相同的 Surface 图片（2018 年 10 月活动合集与 27 张 Surface 合集里各有一份） |
-| **丢失内容** | **无**——剩下的每张图都唯一 |
-| **子主题信息** | 保留在文件名里（`Cyberpunk2077_Wallpapers_Arasaka_3840x2160_EN.webp`、`Surface Laptop 2 - Cobalt.jpg`、`0 - Aura #1 - 1920x1080.webp`） |
-
-</details>
-
----
-
-### 入门精选包（不用一次翻完 29 个文件夹）
-
-| 套装 | 先看这些 | 适合 |
-|------|----------|------|
-| **新机装机** | `2026 Wallpaper` → `2025 Wallpaper` → `macOS-Collections` → `Apple Park` | 4K/5K/6K、Mac 或 Windows |
-| **超宽 / 赛车** | `Ultrawide Wallpapers` → `2026 Wallpaper`（F1、豪车） | 21:9 / 32:9 |
-| **氛围 / 同人** | `黑猫的野望壁纸包` · `2021 Wallpaper`（赛博朋克） · `Phone Wallpapers`（Artemis II） | 动漫、赛博朋克、NASA |
-| **游戏美术 · 全设备** | `GTAVI_Artwork_Wallpapers`（一个文件夹，六种比例，手机/平板/超宽都有） | GTA VI、罪恶都市、多设备通吃 |
-| **豪车 / 工业设计** | `BugattiDestrier` · `2026 Wallpaper`（搜 F1、Audi、Mercedes-AMG） | 超跑、赛车、汽车设计 |
-
----
-
-### 为什么值得 Star / Fork
-
-- **Star**：免费书签、接收更新、帮项目在 GitHub 上被更多人看见 → [**点此 Star**](https://github.com/MilesCorporate/The-Wallpaper-Collection/stargazers)  
-- **Fork**：约 6.1 GiB 媒体文件 / 2,789 张图片与 18 个视频落到你的账号；Git 历史会增加容量，可删减定制并 PR 贡献壁纸 → [**点此 Fork**](https://github.com/MilesCorporate/The-Wallpaper-Collection/fork)
-
-分享链接：`https://github.com/MilesCorporate/The-Wallpaper-Collection`
-
----
-
-### 为什么这份收藏不一样
-
-| 你得到什么 | 意义 |
-|------------|------|
-| **策展，而非爬虫** | 29 个顶层文件夹各有存在理由——年度档案、品牌专题或风格专线 |
-| **扁平，而非套娃** | 只有一级目录，macOS 墙纸面板、Windows 幻灯片和任何文件选择器都能直接看到图片 |
-| **分辨率到位** | 从 1080p 经典到 **4K / 5K / 6K / 8K** 与 **超宽屏（3440×1440+）**，含 F1、豪车与 Mac 级大图 |
-| **设备友好** | iPad（YTECHB）、iPhone 12 官方、超宽合集、深浅色**配对** macOS 渐变 |
-| **文化与工艺** | 赛博朋克公司阵营、动漫大作（**190** 张）、Apple Park **HEIC** 园区、**Artemis II** 绕月视角与 **Bugatti** 专题 |
-| **仍在生长** | 仅 **2026** 文件夹就达 **500.7 MiB / 222 张**——活跃更新线，不是过时快照 |
-
----
-
-### 数据一览
-
-| 指标 | 数值 |
-|------|------|
-| **时间跨度** | 2018 → 2026 |
-| **顶层分类** | **29** 个文件夹 |
-| **目录深度** | **1 级**——没有子文件夹 |
-| **工作区媒体容量** | **约 6.1 GiB**（图片与视频） |
-| **图片数量** | **2,789** 张（JPG / WebP / HEIC / HEIF — PNG 已转 WebP） |
-| **视频数量** | **18** 个（MOV，iPhone 12 Live，位于 `2021 Wallpaper`） |
-| **分辨率** | 1080p 至 **8K** |
-| **最大主题包** | `黑猫的野望壁纸包` — **734.4 MiB**，**189** 张 |
-| **最新主力** | `2026 Wallpaper` — **500.7 MiB**，**222** 张 |
-| **全新专题** | `BugattiDestrier` — **33** 张 BUGATTI Solitaire Destrier 壁纸 |
-| **最新游戏专题** | `GTAVI_Artwork_Wallpapers` — **146** 张 GTA VI 官方美术：19 组 × 6 版式 + 6 组带标版 + 专辑封面 + 4 张海报 |
-| **一个文件夹通吃全设备** | `GTAVI_Artwork_Wallpapers` — 同一张画，六种比例 |
-
----
-
-### 适合谁
-
-- **桌面发烧友** — 超宽、多屏、4K/5K，需要真正能铺满画面的文件  
-- **Mac 用户** — HEIC 园区摄影、`macOS-Collections` 6K 原图、macOS 风格渐变、iPhone/iPad 官方系列  
-- **玩家与科幻迷** — 赛博朋克阵营、The Crew 2、ROG/MSI 年代感  
-- **摄影爱好者** — 历年 Unsplash 精选、Getty、风光与星空  
-- **动漫插画党** — 全库最大的独立主题包  
-- **豪车与设计党** — BUGATTI Solitaire Destrier、F1、Audi RS、Mercedes-AMG 视觉线
-- **航天迷** — **NASA Artemis II** 地月猎户座视角
-- **收藏党** — 按年归档，记录「那一年什么值得留下」  
-
----
-
-### 目录逻辑
-
-```
-The-Wallpaper-Collection/
-├── 📅 年度系列（2018–2026）  ← 时间轴：每年流行什么
-├── 🎨 主题典藏               ← 单点深挖：品牌、游戏、材质、NASA、汽车设计
-├── 🖥️ Ultrawide Wallpapers   ← 21:9 / 32:9 / 全景
-├── 📱 Phone Wallpapers       ← 所有竖屏手机壁纸
-├── 📣 Social Assets          ← 头像、社交横幅、品牌物料
-└── README.md
-```
-
-**年度文件夹** = 品味编年史。**主题文件夹** = 一种审美的全集。**全部只有一级，图片直接平铺。**
-
----
-
-### 29 个文件夹一览
-
-| 文件夹 | 图片 | 体积 | 一句话 |
-|--------|-----:|-----:|--------|
-| `2018-2020 Wallpaper` | 601 | 1009.8 MiB | 奠基时代：Fluent、Surface、ROG、MSI、Windows |
-| `2021 Wallpaper` | 318 + 18 视频 | 774.1 MiB | 游戏复兴：赛博朋克阵营、iPhone 12 Live |
-| `2022 Wallpaper` | 148 | 274.3 MiB | 重质不重量 |
-| `2023 Wallpaper` | 104 | 226.9 MiB | 现代简约 |
-| `2024 Wallpaper` | 89 | 225.4 MiB | 多元融合 |
-| `2025 Wallpaper` | 207 | 641.6 MiB | 进化之年，最全能 |
-| `2026 Wallpaper` | 222 | 500.7 MiB | 当前旗舰 |
-| `Ultrawide Wallpapers` | 186 | 486.0 MiB | 21:9 / 32:9 / 全景，一张专辑 |
-| `Phone Wallpapers` | 173 | 89.8 MiB | iOS / Android / Artemis II / 杂项竖屏 |
-| `Social Assets` | 125 | 21.2 MiB | 头像、横幅、The Crew 2 物料 |
-| `黑猫的野望壁纸包` | 189 | 734.4 MiB | 动漫主场，全库最大 |
-| `macOS-Collections` | 16 | 209.1 MiB | 苹果 6K 收藏图（最高 6106×4512） |
-| `GTAVI_Artwork_Wallpapers` | 146 | 316.3 MiB | 《GTA VI》官方美术 — 19 组 × 6 种版式 + 海报 |
-| `BugattiDestrier` | 33 | 141.4 MiB | BUGATTI 超跑专题 |
-| `Apple Park` | 9 | 129.3 MiB | 苹果园区 HEIC 建筑摄影 |
-| `Stokes` | 10 | 95.8 MiB | 艺术感插画 |
-| `Unsplash` | 20 | 77.4 MiB | 专业摄影 |
-| `CyberPunk Wallpaper` | 29 | 70.3 MiB | 霓虹反乌托邦补充 |
-| `Texture` | 11 | 68.0 MiB | 材质 |
-| `MKBHDWallpapers` | 26 | 38.6 MiB | 科技美学、8K 多边形 |
-| `CrystalWallpapers` | 22 | 32.1 MiB | 水晶 / 折射 |
-| `Windows11-DefaultWallpaper` | 34 | 25.4 MiB | Windows 11 官方主题 A–D / 4K |
-| `Facets` | 5 | 13.0 MiB | 多边形 / 几何抽象 |
-| `GettyImages` | 20 | 10.0 MiB | Getty 精选 |
-| `wallpapers_pack` | 3 | 8.6 MiB | 杂选 |
-| `Mac Internal` | 14 | 4.8 MiB | Mac 内部设计语言 |
-| `Look Back` | 7 | 2.5 MiB | 复古 |
-| `Aura Wallpaper` | 21 | 990.4 KiB | Aura 渐变体系（桌面尺寸） |
-| `LinksPhotograph` | 1 | 160.8 KiB | 摄影参考存档 |
-
----
-
-### 年度系列 — 品味时间线
-
-- **`2018-2020 Wallpaper` · 1009.8 MiB · 601 张** — 奠基时代：Fluent Design、Surface、MSI、ROG、Windows 官方、2018 活动合集。套装已全部平铺，靠文件名区分（`Surface Laptop 2 - Cobalt.jpg`、`ROG_wallpaper_…`）。
-- **`2021 Wallpaper` · 774.1 MiB · 318 张 + 18 个视频** — 游戏复兴：赛博朋克**荒坂 / 康陶 / 军用科技 / 创伤小组**、Hello、Holiday、Yosemite，以及 iPhone 12 Live（18 个 MOV）。
-- **`2022 Wallpaper` · 274.3 MiB · 148 张** — 重质不重量，筛选更严。
-- **`2023 Wallpaper` · 226.9 MiB · 104 张** — 现代简约，适合专注办公。
-- **`2024 Wallpaper` · 225.4 MiB · 89 张** — 多元融合，通向 AI 与超宽屏时代。
-- **`2025 Wallpaper` · 641.6 MiB · 207 张** — 进化之年：深浅色 4K 配对渐变、Mac 原生大图、YTECHB iPad、AI 艺术、F1/豪车。**换新机首选。**
-- **`2026 Wallpaper` · 500.7 MiB · 222 张** — 当前旗舰：Unsplash 2026、自然与野生动物、F1/奔驰/奥迪宽屏、macOS 经典与新渐变。**本月只同步这一个文件夹也值。**
-
----
-
-### 主题典藏 — 执念，打包好了
-
-| 文件夹 | 容量 | 卖点 |
-|--------|------|------|
-| `黑猫的野望壁纸包` | 734.4 MiB · 189 张 | 全库最大 — 动漫/宅文化主场 |
-| `macOS-Collections` | 209.1 MiB · 16 张 | 苹果官方 6K 收藏图，最高 6106×4512 |
-| `GTAVI_Artwork_Wallpapers` | 316.3 MiB · 146 张 | 《GTA VI》官方美术 — 19 组角色/场景 × 6 种版式，含明信片与海报 |
-| `BugattiDestrier` | 141.4 MiB · 33 张 | BUGATTI Solitaire Destrier 超跑视觉 |
-| `Apple Park` | 129.3 MiB · 9 张 HEIC | 苹果园区建筑摄影，Retina 绝配 |
-| `Phone Wallpapers` | 89.8 MiB · 173 张 | 手机竖屏专线 — iPhone 12、Android、Artemis II、杂项 |
-| `Ultrawide Wallpapers` | 486.0 MiB · 186 张 | 21:9 / 32:9 / 全景，全部 ≥ 2.05:1（`GTAVI` 的 20 张超宽图随套装保留，是唯一例外） |
-| `Social Assets` | 21.2 MiB · 125 张 | 头像、社交横幅、育碧 The Crew 2 物料 |
-| `MKBHDWallpapers` | 38.6 MiB · 26 张 | 科技美学、8K 多边形、Bleeding Edge |
-| `CrystalWallpapers` | 32.1 MiB · 22 张 | 水晶/折射合集 |
-| `CyberPunk Wallpaper` | 70.3 MiB · 29 张 | 霓虹反乌托邦独立补充 |
-| `Aura Wallpaper` | 990.4 KiB · 21 张 | Aura 渐变体系（桌面尺寸） |
-| `Texture` / `Stokes` / `Facets` | 68.0 / 95.8 / 13.0 MiB | 材质 · 艺术 · 几何 |
-| `Unsplash` / `GettyImages` / `LinksPhotograph` | 77.4 / 10.0 MiB / 160.8 KiB | 专业摄影通道 |
-| `Mac Internal` / `Windows11-DefaultWallpaper` | 4.8 / 25.4 MiB | 平台原生气质 |
-| `Look Back` / `wallpapers_pack` | 2.5 / 8.6 MiB | 复古与杂选 |
-
----
-
-### 使用建议（按设备）
-
-| 设备 | 推荐入口 |
-|------|----------|
-| **4K / 5K / 6K** | `2025` + `2026` → `MKBHD` → `macOS-Collections` → `Apple Park` |
-| **超宽屏** | `Ultrawide Wallpapers`（186 张，一张专辑） |
-| **1080p** | `Texture`、`Stokes`、`2022–2023` |
-| **iPad** | `2025 Wallpaper`（YTECHB）、`Phone Wallpapers` 竖屏图、`GTAVI_Artwork_Wallpapers` 的 `tablet` 版 |
-| **iPhone** | `Phone Wallpapers`；Live 动态壁纸见 `2021 Wallpaper`（18 个 MOV） |
-| **WallpaperEngine** | Steam 安装；动态壁纸建议独显 |
-
-**HEIC / HEIF（Windows）：** 安装 HEIF 扩展，或用 ImageMagick / GIMP / 在线工具转换。
-
----
-
-### 工具
-
-| 脚本 | 作用 |
-|------|------|
-| `python3 scripts/stats.py` | 按文件夹统计图片/视频数量与体积；`--check` 校验本文数字**并检查是否又长出子文件夹**，`--write` 自动修正 |
-| `python3 scripts/build_gallery.py` | 本地生成带懒加载缩略图的 `gallery/index.html`（已 gitignore） |
-| `bash scripts/heic2jpg.sh` | 批量把 HEIC/HEIF 转成同名 JPG，方便 Windows / Linux |
-
----
-
-### 版权说明
-
-本仓库为**个人策展收藏**，供欣赏与参考。
-
-- 图片权利归原作者与权利方所有  
-- 以**个人桌面使用**为主  
-- **商业使用**须另行取得授权（Getty、品牌方、NASA 媒体政策等）  
-- 请勿将整库商业化再分发  
-- Unsplash 遵循 [Unsplash License](https://unsplash.com/license)  
-
-版权问题请通过 GitHub Issues 联系。
-
----
-
-### 更新记录
-
-| 时间 | 变更 |
-|------|------|
-| **2026 年 11 月 20 日** | **去重清理：删除 50 个文件 / 83.7 MiB，没有丢失任何独有图片。** 其中 `2021 Wallpaper` 里 30 张与 `Windows11-DefaultWallpaper` 重复的副本（主题夹保留完整套装）、3 个 macOS 6K 重复文件、9 个其余跨夹重复、6 个 `_副本` / `copy` / `(2)` 残留文件。同时把最后 5 个 PNG 转成 WebP q92（26.8 → 2.1 MiB，PSNR 41.9–50 dB）。现为 **29 个文件夹 / 2,789 张 / 18 个视频 / ~6.1 GiB**，仍然只有一级、零子文件夹 |
-| **2026 年 11 月 20 日** | **新增专题。** `GTAVI_Artwork_Wallpapers` — **146** 张 GTA VI 官方美术（19 组 × 6 种版式、6 组带标版、专辑封面与 4 张 5775×7900 海报），入库即拍平。现为 **29 个文件夹 / 2,839 张 / 18 个视频 / ~6.2 GiB**，仍然只有一级、零子文件夹 |
-| **2026 年 10 月 28 日** | **扁平化改版。** 28 个文件夹全部收成一级：**804 个文件**上移、**78 个**子目录删除、**7 张**逐字节重复图合并（2018 活动合集 / Surface 合集）；补充 `macOS-Collections` 说明。现为 **28 个文件夹 / 2,688 张 / 18 个视频 / ~5.9 GiB**，可直接在「系统设置 → 墙纸 → 添加文件夹…」里使用 |
-| **2026 年 10 月 21 日** | 重新策展：手机壁纸 → `Phone Wallpapers/`，头像/物料 → `Social Assets/`，超宽 → `Ultrawide Wallpapers/`；删除逐字节重复的 `Year of 2021`；PNG 全部转 WebP q92；当时为 **28 个文件夹 / 2,685 张 / 18 个视频 / ~5.8 GiB**，`.git` 从 8.9 GB 降到 5.7 GB — 已有的 clone/fork 请看 **[MIGRATION.md](MIGRATION.md)** |
-| **2026 年 10 月 8 日** | 按工作区复核统计：**27 个文件夹**、**3,079 张图片**、**36 个视频**，媒体约 **10.2 GiB**；`2026 Wallpaper` 为 **272 张 / 约 963 MiB** |
-| **2026 年 8 月 7 日** | README 数据刷新：约 18 GB、**3,033 张**、**26 个文件夹**；新增 **`BugattiDestrier`**（33 张 / 141 MB） |
-| **2026 年 6 月** | README v10 展示版；此前数据快照（2,918 张、25 类） |
-| **2026** | 较早快照：`2026 Wallpaper` 为 **242 张 / 831 MB**；新增 **`Artemis II`**（22 张） |
-| **2025** | **252 张 / 1.1 GB** — AI、iPad、超宽、macOS 深浅配对、F1/豪车 |
-| **2021** | 赛博朋克阵营高峰；iPhone 12 官方 |
-| **2018** | 收藏库创立 |
-
----
-
-### 联系与贡献
-
-**想让收藏库持续变大？** Star、Fork、提 Issue、发 PR — 开源档案馆就是这样长大的。
-
-| 方式 | 链接 |
-|------|------|
-| **Star** | [点 Star](https://github.com/MilesCorporate/The-Wallpaper-Collection/stargazers) |
-| **Fork** | [Fork 到自己](https://github.com/MilesCorporate/The-Wallpaper-Collection/fork) |
-| **Issue** | [提交建议 / 版权](https://github.com/MilesCorporate/The-Wallpaper-Collection/issues/new) |
-
-欢迎推荐值得单独成夹的壁纸、提交新专题、改进文档与中文说明。
-
-**唯一需要注意的规则：** 新图请加进现有顶层文件夹，或提议一个**新的顶层文件夹**——不要再套子文件夹。详见 [CONTRIBUTING.md](CONTRIBUTING.md)。
-
-<p align="center">
-  <a href="https://github.com/MilesCorporate/The-Wallpaper-Collection/stargazers"><img src="https://img.shields.io/badge/⭐_有帮助就点Star-ff4785?style=for-the-badge" alt="Star"></a>
-  <a href="https://github.com/MilesCorporate/The-Wallpaper-Collection/fork"><img src="https://img.shields.io/badge/🍴_Fork整个博物馆-24292f?style=for-the-badge" alt="Fork"></a>
-</p>
-
----
-
-### 收藏奖杯榜
-
-| 奖项 | 得主 |
-|------|------|
-| 最大主题 | `黑猫的野望壁纸包` |
-| 最全能单年 | `2025 Wallpaper` |
-| 当前增长引擎 | `2026 Wallpaper` |
-| 最新汽车专题 | `BugattiDestrier`（33 张 BUGATTI 壁纸） |
-| 最 premium 设备向 | `Apple Park`（HEIC） |
-| 最高原生分辨率 | `macOS-Collections`（6K，最高 6106×4512） |
-| 最震撼真实太空 | `Phone Wallpapers`（22 张 NASA Artemis II 壁纸） |
-| 最深游戏叙事 | `2021 Wallpaper`（赛博朋克公司阵营） · `GTAVI_Artwork_Wallpapers`（雷奥尼达角色与地图） |
-
----
-
-**最后更新：** 2026 年 11 月 20 日 · **版本：** v12.1 GTA VI Edition · **Release：** v5.0.0
-
 <p align="center">
   <strong>⭐ Star · 🍴 Fork · 🔗 Share</strong><br>
   <a href="https://github.com/MilesCorporate/The-Wallpaper-Collection">MilesCorporate/The-Wallpaper-Collection</a>
 </p>
 
-*Eight years. Twenty-eight flat shelves. One clone — star it if it earns a place on your desktop.*
-
-*八年积累 · 二十八个扁平文件夹 · 好用的话请 Star —— 你的一个点击，是下一个用户找到它的捷径。*
+*Eight years. Twenty-nine flat shelves. One clone — star it if it earns a place on your desktop.*
