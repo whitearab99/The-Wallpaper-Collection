@@ -1,0 +1,52 @@
+name: Publish wallpaper gallery
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: wallpaper-gallery-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/configure-pages@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow pillow-heif
+      - name: Build thumbnails and gallery
+        env:
+          WALLPAPER_REPOSITORY: ${{ github.repository }}
+          WALLPAPER_REVISION: ${{ github.sha }}
+        run: |
+          python scripts/build_gallery.py --workers 2 --originals-url "https://raw.githubusercontent.com/$WALLPAPER_REPOSITORY/$WALLPAPER_REVISION/"
+          test -n "$(find gallery/thumbs -name '*.webp' -print -quit)"
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: gallery
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy gallery
+        id: deployment
+        uses: actions/deploy-pages@v4
