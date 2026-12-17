@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101315">
+  <title>The Wallpaper Collection</title>
+  <style>@@STYLE@@</style>
+</head>
+<body>
+  <header class="page masthead">
+    <h1>The Wallpaper Collection</h1>
+    <section class="library" aria-label="Your Mac wallpaper folder">
+      <div class="library-copy">
+        <p id="scan-status" role="status">See which wallpapers you’ve already copied.</p>
+        <p id="scan-note">Your files stay on your Mac.</p>
+      </div>
+      <div class="library-actions">
+        <button type="button" class="accent" id="choose-folder">Check my Mac folder</button>
+        <button type="button" id="forget-folder" hidden>Clear scan</button>
+        <input id="folder-picker" type="file" webkitdirectory hidden>
+      </div>
+    </section>
+  </header>
+  <main class="page">
+    <div class="tools">
+      <label class="search">
+        <span>Search</span>
+        <input type="search" id="search" placeholder="Search filenames…">
+      </label>
+      <label>
+        <span>Collection folder</span>
+        <select id="folder"><option value="">All folders</option></select>
+      </label>
+      <label>
+        <span>Orientation</span>
+        <select id="orientation">
+          <option value="">Any shape</option>
+          <option value="landscape">Landscape</option>
+          <option value="portrait">Portrait</option>
+          <option value="square">Square</option>
+        </select>
+      </label>
+      <label>
+        <span>Show</span>
+        <select id="status-filter">
+          <option value="">Visible wallpapers</option>
+          <option value="imported" disabled>Imported</option>
+          <option value="remaining" disabled>Not imported</option>
+          <option value="hidden">Hidden</option>
+        </select>
+      </label>
+      <label>
+        <span>Sort by</span>
+        <select id="sort">
+          <option value="folder">Folder, then name</option>
+          <option value="name">Filename</option>
+          <option value="resolution">Highest resolution</option>
+          <option value="bytes">Largest file</option>
+        </select>
+      </label>
+    </div>
+    <div class="results">
+      <p id="count" aria-live="polite"></p>
+      <button id="undo" type="button" hidden></button>
+    </div>
+    <div class="grid" id="grid"></div>
+    <div class="empty" id="empty" hidden>
+      <p id="empty-message"></p>
+      <button type="button" id="reset">Clear filters</button>
+    </div>
+    <button id="more" type="button" hidden>Show more</button>
+  </main>
+
+  <template id="wallpaper-card">
+    <article class="card">
+      <button type="button" class="card-preview"><img loading="lazy" decoding="async" alt=""></button>
+      <span class="badge" hidden>✓ Imported</span>
+      <div class="caption">
+        <p class="filename"></p>
+        <p class="meta"><span class="dimensions"></span><span class="file-size"></span></p>
+      </div>
+    </article>
+  </template>
+
+  <dialog id="viewer" aria-labelledby="viewer-title">
+    <div class="viewer-inner">
+      <header class="viewer-top">
+        <p id="viewer-position"></p>
+        <button id="close-viewer" type="button" autofocus>Close <span aria-hidden="true">×</span></button>
+      </header>
+      <div class="stage">
+        <img id="preview" alt="">
+        <button id="previous" type="button" aria-label="Previous wallpaper" title="Previous wallpaper (left arrow)">‹</button>
+        <button id="next" type="button" aria-label="Next wallpaper" title="Next wallpaper (right arrow)">›</button>
+      </div>
+      <footer class="viewer-details">
+        <div class="viewer-info">
+          <h2 id="viewer-title"></h2>
+          <p id="viewer-folder"></p>
+          <div class="viewer-meta">
+            <p id="viewer-size"></p>
+            <span class="badge" id="viewer-imported" hidden>✓ Imported</span>
+          </div>
+          <p id="viewer-quality" role="status"></p>
+        </div>
+        <div class="viewer-actions">
+          <button id="toggle-hidden" type="button">Hide from gallery</button>
+          <button id="download" type="button" class="accent">Download original</button>
+          <a id="original" target="_blank" rel="noopener">Open original</a>
+          <p id="download-status" role="status"></p>
+        </div>
+      </footer>
+    </div>
+  </dialog>
+
+  <script type="application/json" id="catalog">@@CATALOG@@</script>
+  <script>@@SCRIPT@@</script>
+</body>
+</html>

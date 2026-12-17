@@ -608,6 +608,14 @@ Install via Steam. Some Workshop items need subscription. GPU recommended; disab
 | `python3 scripts/build_gallery.py` | Builds a local HTML gallery with lazy thumbnails in `gallery/` (gitignored) |
 | `bash scripts/heic2jpg.sh` | Converts HEIC/HEIF to JPEG siblings for Windows / Linux |
 
+### Gallery
+
+Open [the gallery](https://wallpapers.frank-md.com/) and select a wallpaper to preview it at full size. Use the left and right arrow keys to browse and Esc to close the preview. **Hide from gallery** removes a wallpaper from your everyday view. To bring it back, choose **Show → Hidden** and open it to select **Restore wallpaper**.
+
+To find copies you already saved, choose **Check my Mac folder** and select your personal wallpaper folder. The browser compares exact file contents, including in subfolders, so renamed copies still get an **Imported** badge. Scan again after adding or removing copies. Edited or re-encoded copies are treated as different files. The scan and hidden choices are saved in your browser. The comparison takes place on your device.
+
+The [GitHub Pages workflow](.github/workflows/gallery-pages.yml) builds and publishes the gallery from this fork’s `main` branch.
+
 ---
 
 ## Copyright & fair use
