@@ -257,8 +257,8 @@ function showWallpaper(index) {
   byId('original').href = url;
   byId('viewer-quality').textContent = '';
   downloadStatus.textContent = '';
-  previous.disabled = index === 0;
-  next.disabled = index === rows.length - 1;
+  previous.setAttribute('aria-disabled', index === 0);
+  next.setAttribute('aria-disabled', index === rows.length - 1);
   preview.alt = wallpaper.name;
   preview.src = thumbnail(wallpaper);
   const original = new Image();
@@ -278,8 +278,8 @@ byId('close-viewer').addEventListener('click', () => viewer.close());
 viewer.addEventListener('click', event => {
   if (event.target === viewer) viewer.close();
 });
-viewer.addEventListener('keydown', event => {
-  if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+document.addEventListener('keydown', event => {
+  if (viewer.open && (event.key === 'ArrowLeft' || event.key === 'ArrowRight')) {
     event.preventDefault();
     showWallpaper(currentIndex + (event.key === 'ArrowLeft' ? -1 : 1));
   }
@@ -316,9 +316,10 @@ undo.addEventListener('click', () => {
 });
 
 download.addEventListener('click', async () => {
+  if (download.getAttribute('aria-disabled') === 'true') return;
   const wallpaper = rows[currentIndex];
   const version = previewVersion;
-  download.disabled = true;
+  download.setAttribute('aria-disabled', 'true');
   downloadStatus.textContent = 'Preparing download…';
   let objectUrl;
   try {
@@ -342,7 +343,7 @@ download.addEventListener('click', async () => {
       downloadStatus.textContent = 'Download failed. Try again or use Open original.';
     }
   } finally {
-    download.disabled = false;
+    download.removeAttribute('aria-disabled');
     if (objectUrl) setTimeout(() => URL.revokeObjectURL(objectUrl), 30000);
   }
 });
